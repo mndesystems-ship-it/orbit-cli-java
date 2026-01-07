@@ -1,0 +1,8 @@
+{
+  "orbit" : "1.0",
+  "id" : "24ecf1a6-83e6-4bf5-9847-8f843fcd22e0",
+  "action" : "open",
+  "payload" : {
+    "url" : "https://example.com"
+  }
+}
