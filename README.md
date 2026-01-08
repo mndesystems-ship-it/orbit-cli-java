@@ -1,3 +1,9 @@
+⚠️ ARCHIVED / MOVED
+
+This project is no longer maintained.
+Development has moved to:
+https://github.com/mndesystems-ship-it/orbit-java
+
 # Orbit CLI
 
 Orbit CLI is a strict, fail-closed command-line tool for working with **Orbit Protocol v1.0** intents.
